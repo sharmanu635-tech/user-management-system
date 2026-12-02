@@ -1,0 +1,73 @@
+spring:
+  config:
+    import: optional:file:.env[.properties]
+  datasource:
+    url: jdbc:postgresql://localhost:5432/user_management_db
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+server:
+  port: 8080
+
+jwt:
+  secret: ${JWT_SECRET}
+  expiration-ms: 3600000
+
+app:
+  mail:
+    from: ${MAIL_USERNAME:}
+    from-name: User Management System
+  frontend:
+    reset-password-url: http://localhost:3000/reset-password
+
+  security:
+    public-endpoints:
+      - paths:
+          - /auth/login
+          - /auth/forgot-password
+          - /auth/reset-password
+      - paths:
+          - /swagger-ui/**
+          - /v3/api-docs/**
+    cors:
+      allowed-origins:
+        - http://localhost:3000
+      allowed-methods: [GET, POST, PUT, PATCH, DELETE, OPTIONS]
+      allowed-headers: ["*"]
+      allow-credentials: false
+
+    role-management-permissions:
+      - PER_CREATE_USER
+      - PER_CREATE_ROLE
+      - PER_UPDATE_ROLE
+      - PER_ASSIGN_USER_ROLES
+
+  initial-admin:
+    role-name: SUPER_USER
+    email: admin@example.com
+    password: ${INITIAL_ADMIN_PASSWORD}
+    first-name: System
+    last-name: Administrator
+    location: Kathmandu
+    phone-number: "9800000000"

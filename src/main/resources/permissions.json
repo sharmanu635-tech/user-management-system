@@ -1,0 +1,92 @@
+[
+  {
+    "name": "create user",
+    "code": "PER_CREATE_USER",
+    "description": "Permission to create a new user and assign roles to them"
+  },
+  {
+    "name": "view user",
+    "code": "PER_VIEW_USER",
+    "description": "Permission to view details of any user"
+  },
+  {
+    "name": "list users",
+    "code": "PER_LIST_USERS",
+    "description": "Permission to view the list of all users"
+  },
+  {
+    "name": "update user",
+    "code": "PER_UPDATE_USER",
+    "description": "Permission to update details of any user"
+  },
+  {
+    "name": "delete user",
+    "code": "PER_DELETE_USER",
+    "description": "Permission to delete a user"
+  },
+  {
+    "name": "change user status",
+    "code": "PER_CHANGE_USER_STATUS",
+    "description": "Permission to change the status of a user"
+  },
+  {
+    "name": "block user",
+    "code": "PER_BLOCK_USER",
+    "description": "Permission to block a user"
+  },
+  {
+    "name": "unblock user",
+    "code": "PER_UNBLOCK_USER",
+    "description": "Permission to unblock a user"
+  },
+  {
+    "name": "view user activity",
+    "code": "PER_VIEW_USER_ACTIVITY",
+    "description": "Permission to view the block, unblock and role history of a user"
+  },
+  {
+    "name": "assign user roles",
+    "code": "PER_ASSIGN_USER_ROLES",
+    "description": "Permission to assign roles to a user"
+  },
+  {
+    "name": "create role",
+    "code": "PER_CREATE_ROLE",
+    "description": "Permission to create a role"
+  },
+  {
+    "name": "view role",
+    "code": "PER_VIEW_ROLE",
+    "description": "Permission to view roles"
+  },
+  {
+    "name": "update role",
+    "code": "PER_UPDATE_ROLE",
+    "description": "Permission to update a role and its permissions"
+  },
+  {
+    "name": "delete role",
+    "code": "PER_DELETE_ROLE",
+    "description": "Permission to delete a role"
+  },
+  {
+    "name": "view permission",
+    "code": "PER_VIEW_PERMISSION",
+    "description": "Permission to view the list of permissions"
+  },
+  {
+    "name": "create password policy",
+    "code": "PER_CREATE_PASSWORD_POLICY",
+    "description": "Permission to create the password policy"
+  },
+  {
+    "name": "view password policy",
+    "code": "PER_VIEW_PASSWORD_POLICY",
+    "description": "Permission to view the password policy"
+  },
+  {
+    "name": "update password policy",
+    "code": "PER_UPDATE_PASSWORD_POLICY",
+    "description": "Permission to update the password policy"
+  }
+]
